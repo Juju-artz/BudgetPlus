@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Budget+</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Budget+">
+<meta name="theme-color" content="#35b7a5">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#eef1f4;--surface:#fff;--ink:#14232b;--muted:#5d6e78;--line:#d5dde3;--inc:#1b7a4b;--exp:#b3372f;--accent:#24445c;--accent-ink:#fff;--key:#fff;--keyb:#c4ced6;--op:#d7ece8;--opb:#a9cdc6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1a20;--surface:#17252d;--ink:#e8eef2;--muted:#93a4af;--line:#2a3b45;--inc:#4cc58a;--exp:#ff8279;--accent:#8fc1e0;--accent-ink:#0f1a20;--key:#22343e;--keyb:#0b1419;--op:#1e5a55;--opb:#0f3834}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1a20;--surface:#17252d;--ink:#e8eef2;--muted:#93a4af;--line:#2a3b45;--inc:#4cc58a;--exp:#ff8279;--accent:#8fc1e0;--accent-ink:#0f1a20;--key:#22343e;--keyb:#0b1419;--op:#1e5a55;--opb:#0f3834}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:14px 16px 120px}
+.brand{display:flex;align-items:center;gap:10px;font:600 24px Fraunces,Georgia,serif}.brand img{border-radius:11px}.brand .eye{margin-left:auto}
+.eye{border:1px solid var(--line);background:var(--surface);border-radius:20px;font:500 14px "IBM Plex Sans",sans-serif;color:var(--ink);padding:5px 14px;cursor:pointer}
+.period{display:flex;gap:6px;margin:12px 0}.period select{margin:0;flex:1}.period button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;width:40px;font-size:20px;cursor:pointer}
+small{color:var(--muted);font-size:14px}
+h1{font:600 clamp(34px,10vw,48px)/1.1 Fraunces,Georgia,serif;margin:2px 0;font-variant-numeric:tabular-nums}
+h1.neg{color:var(--exp)}h2{font-size:17px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.stats>div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px}.stats small{display:block}
+.stats b{font-size:15px;font-variant-numeric:tabular-nums;word-break:break-word}
+.inc{color:var(--inc)}.exp{color:var(--exp)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
+.hint,.empty{color:var(--muted);font-size:14px;margin:0 0 8px}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:12px}
+.seg button{border:0;background:none;color:var(--muted);padding:9px;font:500 15px "IBM Plex Sans",sans-serif;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+label{display:block;font-size:14px;color:var(--muted);margin:0 0 12px}
+input,select{display:block;width:100%;margin-top:4px;padding:10px 12px;font:16px "IBM Plex Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+textarea{display:block;width:100%;margin-top:4px;min-height:100px;padding:10px;font:13px ui-monospace,monospace;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--ink);font:500 15px "IBM Plex Sans",sans-serif;cursor:pointer}
+.acts{display:flex;gap:8px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.tile{border:1.5px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);padding:16px 2px;font:500 13px "IBM Plex Sans",sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;overflow-wrap:anywhere}
+.tile span{font-size:26px;line-height:1.2}.tile.on{border-color:var(--accent);background:var(--surface);box-shadow:0 0 0 1.5px var(--accent) inset;font-weight:600}
+.disp{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 12px;margin-bottom:12px}
+.disp input{border:0;background:none;padding:6px 0;margin:0}
+.amtrow{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.amtrow b{font:600 32px Fraunces,Georgia,serif;font-variant-numeric:tabular-nums;word-break:break-all}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.key{border:0;border-radius:14px;background:var(--key);color:var(--ink);font:600 22px "IBM Plex Sans",sans-serif;height:54px;box-shadow:0 4px 0 var(--keyb);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;position:relative;touch-action:manipulation;margin:0}
+.key:active{transform:translateY(3px);box-shadow:0 1px 0 var(--keyb)}
+.key.op{background:var(--op);box-shadow:0 4px 0 var(--opb);color:var(--accent)}
+.key.ok{background:var(--inc);color:var(--surface);box-shadow:0 4px 0 rgba(0,0,0,.3);font-size:26px}
+.key.sm{font-size:14px}.key.w2{grid-column:span 2}
+.key[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.key input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;padding:0}
+.err{color:var(--exp);font-size:14px;min-height:20px;margin:6px 0 0}
+svg{width:100%;height:auto;display:block}
+.gl{stroke:var(--line);stroke-width:1}.tx{fill:var(--muted);font-size:11px}.big{fill:var(--ink);font:600 17px Fraunces,Georgia,serif}
+.bi{fill:var(--inc)}.be{fill:var(--exp)}.sel{fill:var(--line);opacity:.55}.hit{cursor:pointer}
+.legend{display:flex;gap:16px;font-size:14px;color:var(--muted);margin-top:6px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.dn{max-width:260px;margin:0 auto 8px}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}li:first-child{border-top:0}
+.em{font-size:24px;width:34px;text-align:center}.dot{width:10px;height:10px;border-radius:50%}
+.t{flex:1;min-width:0}.t span{display:block;font-weight:500}.t small{overflow-wrap:anywhere}
+.a{font-weight:600;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.a small{display:block;font-weight:400}
+li button{border:0;background:none;color:var(--muted);cursor:pointer;padding:6px 8px;border-radius:6px;font:14px "IBM Plex Sans",sans-serif}li button.x{font-size:20px;padding:2px 8px}
+.bar{height:10px;background:var(--bg);border-radius:6px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--inc);border-radius:6px}
+.nw{background:linear-gradient(135deg,#1f9c8a,#24445c);color:#fff;border:0}.nw small{color:#dff5f0}.nw h1{color:#fff}.nw .eye{float:right}
+.wg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.wg>div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}.wg b{display:block;font-size:17px;font-variant-numeric:tabular-nums}
+.sum{margin:0 0 6px;font-size:15px}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));z-index:10}
+nav button{border:0;background:none;color:var(--muted);font:500 12px "IBM Plex Sans",sans-serif;display:flex;flex-direction:column;align-items:center;gap:0;padding:4px;cursor:pointer}
+nav button span{font-size:22px}nav button[aria-current="true"]{color:var(--accent);font-weight:600}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:14px;z-index:20;max-width:90%}
+#toast button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;margin-left:8px}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><img id="logo" alt="" width="44" height="44">Budget+<button class="eye" type="button" aria-label="Hide or show amounts">Hide</button></div>
+<div class="period" id="period"><button id="prev" type="button" aria-label="Previous">‹</button><select id="mon" aria-label="Month"></select><select id="year" aria-label="Year"></select><button id="next" type="button" aria-label="Next">›</button></div>
+
+<div id="tab-ledger">
+  <section><small id="balLbl">Balance</small><h1 id="bal">RM 0.00</h1><small id="allT"></small></section>
+  <div class="stats" id="stats"></div>
+  <div id="budget"></div>
+
+  <section class="card">
+    <div class="seg" role="group" aria-label="Type"><button type="button" id="tExp" aria-pressed="true">Expense</button><button type="button" id="tInc" aria-pressed="false">Income</button></div>
+    <div class="tiles" id="tiles"></div>
+    <div id="newBox" hidden><label>New category name<input id="newcat" maxlength="20" placeholder="e.g. Pets"></label></div>
+    <div class="disp"><input id="note" maxlength="60" placeholder="Write a note…" aria-label="Note"><div class="amtrow"><small id="catLbl"></small><div style="text-align:right"><b id="expr">0</b><br><small id="live"></small></div></div></div>
+    <div class="keys" id="keys">
+      <label class="key sm w2"><span id="dTxt">Today</span><input id="date" type="date" aria-label="Date"></label>
+      <button class="key sm" id="repBtn" type="button" aria-pressed="false">Repeat</button>
+      <button class="key ok" id="ok" type="button" aria-label="Save record">✓</button>
+      <button class="key op" data-k="*" type="button">×</button><button class="key" data-k="7" type="button">7</button><button class="key" data-k="8" type="button">8</button><button class="key" data-k="9" type="button">9</button>
+      <button class="key op" data-k="/" type="button">÷</button><button class="key" data-k="4" type="button">4</button><button class="key" data-k="5" type="button">5</button><button class="key" data-k="6" type="button">6</button>
+      <button class="key op" data-k="-" type="button">−</button><button class="key" data-k="1" type="button">1</button><button class="key" data-k="2" type="button">2</button><button class="key" data-k="3" type="button">3</button>
+      <button class="key op" data-k="+" type="button">+</button><button class="key" data-k="." type="button">.</button><button class="key" data-k="0" type="button">0</button><button class="key" id="bsp" data-k="⌫" type="button" aria-label="Backspace">⌫</button>
+    </div>
+    <p class="hint" style="margin-top:8px">Type sums like 12+3.5. Hold ⌫ to clear. Repeat adds the record every month.</p>
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn" id="cancel" type="button" hidden>Cancel editing</button>
+  </section>
+
+  <section class="card">
+    <h2>Check a date</h2><p class="hint">Pick a day, or a start and end date.</p>
+    <div class="row"><label>From<input id="d1" type="date"></label><label>To (optional)<input id="d2" type="date"></label></div>
+    <div id="dayOut"></div>
+  </section>
+
+  <section class="card">
+    <h2 id="histTitle" style="margin-bottom:8px">History</h2>
+    <input id="q" type="search" placeholder="Search category or note" aria-label="Search" style="margin:0 0 6px">
+    <ul id="list"></ul>
+  </section>
+</div>
+
+<div id="tab-wallet" hidden>
+  <section class="card nw"><button class="eye" type="button" aria-label="Hide or show amounts">Hide</button><small>Net worth</small><h1 id="nw">RM 0.00</h1><small>All income minus all expenses</small></section>
+  <div class="wg" id="wcards"></div>
+</div>
+
+<div id="tab-charts" hidden>
+  <section class="card">
+    <div class="seg" role="group" aria-label="Chart type"><button type="button" id="bExp" aria-pressed="true">Expenses</button><button type="button" id="bInc" aria-pressed="false">Income</button></div>
+    <div class="dn" id="donut"></div><ul id="brk"></ul>
+  </section>
+  <section class="card">
+    <h2 id="chTitle">Monthly overview</h2><p class="hint">Tap a month to jump to it.</p>
+    <div id="chart"></div>
+    <div class="legend"><span><i style="background:var(--inc)"></i>Income</span><span><i style="background:var(--exp)"></i>Expenses</span></div>
+  </section>
+  <section class="card">
+    <div class="head"><h2>What changed</h2><div class="seg" id="cmpSeg" role="group" aria-label="Compare with" style="margin:0"><button type="button" id="cPrev" aria-pressed="true">Last month</button><button type="button" id="cAvg" aria-pressed="false">3-month avg</button></div></div>
+    <div id="cmpTop"></div><ul id="cmp"></ul>
+  </section>
+</div>
+
+<div id="tab-more" hidden>
+  <section class="card"><h2 style="margin-bottom:10px">Settings</h2>
+    <label>Currency label<input id="cur" maxlength="4"></label>
+    <label>Monthly spending budget (0 to turn off)<input id="bud" type="number" inputmode="decimal" min="0" step="1"></label>
+  </section>
+  <section class="card"><h2 style="margin-bottom:6px">Backup</h2>
+    <p class="hint">Your records stay on this device only. Copy a backup now and then, and paste it here to restore.</p>
+    <div class="acts"><button class="btn" id="exp2" type="button">Show my data</button><button class="btn" id="imp" type="button">Restore from text</button></div>
+    <textarea id="bk" spellcheck="false" style="margin-top:10px" placeholder="Backup text appears here"></textarea><p class="hint" id="bkMsg"></p>
+  </section>
+</div>
+</main>
+<div id="toast" hidden></div>
+<nav aria-label="Main">
+  <button type="button" data-tab="ledger" aria-current="true"><span>📒</span>Ledger</button>
+  <button type="button" data-tab="wallet"><span>👛</span>Wallet</button>
+  <button type="button" data-tab="charts"><span>📊</span>Charts</button>
+  <button type="button" data-tab="more"><span>⚙️</span>More</button>
+</nav>
+
+<script>
+const $=id=>document.getElementById(id);
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const COL=["#4f9be8","#ef8a6e","#e3b341","#5cc38b","#b58be0","#e66f9a","#4cc3c9","#9aa64f","#c98b5e","#7d8da1"];
+const DEF={expense:["Lunch","Dinner","Gifts","Telco","Rent","Clothing","Mileage","Beauty","Daily","Medical","Social","Tax","Other"],income:["Salary","Bonus","Investment","Part-time","Freelance","Gift","Other"]};
+const KEY="tracker-v2";
+const S={items:[],cats:{expense:[...DEF.expense],income:[...DEF.income]},emo:{},cur:"RM",budget:0,hide:false,stopped:[],year:new Date().getFullYear(),month:new Date().getMonth(),tab:"ledger",fType:"expense",sel:"Lunch",expr:"",edit:null,rep:false,bType:"expense",cmp:"prev",q:""};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=n=>Math.abs(n).toLocaleString("en-MY",{minimumFractionDigits:2,maximumFractionDigits:2});
+const money=n=>S.hide?S.cur+" ••••":(n<0?"−":"")+S.cur+" "+num(n);
+const sm=n=>S.hide?"••••":(n<0?"−":"+")+S.cur+" "+num(n);
+const sum=a=>a.reduce((s,i)=>s+i.amount,0);
+const ab=n=>S.hide?"":n>=1000?(n/1000).toFixed(n>=10000?0:1)+"k":String(Math.round(n));
+const today=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};
+const label=()=>S.month===null?String(S.year):MON[S.month]+" "+S.year;
+const inYear=()=>S.items.filter(i=>+i.date.slice(0,4)===S.year);
+const inPeriod=()=>inYear().filter(i=>S.month===null||+i.date.slice(5,7)-1===S.month);
+const ix=i=>+i.date.slice(0,4)*12+ +i.date.slice(5,7)-1;
+const valid=i=>i&&typeof i.amount==="number"&&typeof i.date==="string"&&/^\d{4}-\d{2}-\d{2}/.test(i.date)&&typeof i.category==="string";
+const newId=()=>{let id=Date.now();while(S.items.some(i=>i.id===id))id++;return id};
+
+function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||"null");if(d){apply(d);return}
+  const o=JSON.parse(localStorage.getItem("tracker-items")||"[]");if(Array.isArray(o))S.items=o.filter(valid)}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({items:S.items,cats:S.cats,cur:S.cur,stopped:S.stopped,emo:S.emo,budget:S.budget,hide:S.hide}))}catch(e){}}
+function apply(d){
+  S.items=(d.items||[]).filter(valid).map((i,n)=>({id:i.id||Date.now()+n,category:i.category,amount:i.amount,date:i.date,note:i.note||"",recId:i.recId}));
+  if(d.cats&&Array.isArray(d.cats.expense)&&Array.isArray(d.cats.income))S.cats={expense:d.cats.expense.map(String),income:d.cats.income.map(String)};
+  if(d.cur)S.cur=String(d.cur).slice(0,4);
+  S.stopped=Array.isArray(d.stopped)?d.stopped:[];S.emo=d.emo&&typeof d.emo==="object"?d.emo:{};S.budget=+d.budget||0;S.hide=!!d.hide;
+  ["expense","income"].forEach(t=>DEF[t].forEach(c=>{if(!S.cats[t].includes(c))S.cats[t].push(c)}));
+  S.items.forEach(i=>{const t=i.amount<0?"expense":"income";if(!S.cats[t].includes(i.category))S.cats[t].push(i.category)});
+}
+function autoRepeat(){
+  const n=new Date(),cm=n.getFullYear()*12+n.getMonth(),base={};let add=false;
+  S.items.filter(i=>i.recId).forEach(i=>{if(!base[i.recId]||i.date<base[i.recId].date)base[i.recId]=i});
+  Object.values(base).forEach(b=>{
+    if(S.stopped.includes(b.recId))return;
+    const [y,m,d]=b.date.split("-").map(Number);
+    for(let k=y*12+m;k<=cm;k++){
+      const yy=Math.floor(k/12),mm=k%12,ym=yy+"-"+String(mm+1).padStart(2,"0");
+      if(S.items.some(i=>i.recId===b.recId&&i.date.slice(0,7)===ym))continue;
+      S.items.push({id:newId(),category:b.category,amount:b.amount,date:ym+"-"+String(Math.min(d,new Date(yy,mm+1,0).getDate())).padStart(2,"0"),note:b.note,recId:b.recId});add=true;
+    }
+  });
+  if(add)save();
+}
+
+let tm;
+function toast(msg,undo){const t=$("toast");t.innerHTML=esc(msg)+(undo?` <button type="button" id="undo">Undo</button>`:"");t.hidden=false;
+  if(undo)$("undo").onclick=()=>{undo();t.hidden=true};clearTimeout(tm);tm=setTimeout(()=>t.hidden=true,5000)}
+function err(m){$("err").textContent=m}
+
+/* ---------- entry keypad ---------- */
+function calc(x){x=x.replace(/[+\-*/.]+$/,"");if(!x||!/^[0-9.+\-*/]+$/.test(x))return NaN;
+  try{const v=Function('"use strict";return('+x+')')();return isFinite(v)?Math.round(v*100)/100:NaN}catch(e){return NaN}}
+function renderExpr(){
+  $("expr").textContent=(S.expr||"0").replace(/\*/g,"×").replace(/\//g,"÷").replace(/-/g,"−");
+  const v=calc(S.expr);$("live").textContent=/[+\-*/]/.test(S.expr)&&!isNaN(v)?"= "+num(v):"";
+}
+function press(k){
+  const L=S.expr.slice(-1),seg=S.expr.split(/[+\-*/]/).pop();
+  if(k==="⌫")S.expr=S.expr.slice(0,-1);
+  else if("+-*/".includes(k)){if(!S.expr)return;S.expr="+-*/".includes(L)?S.expr.slice(0,-1)+k:S.expr+k}
+  else if(k==="."){if(seg.includes("."))return;S.expr+=seg?".":"0."}
+  else S.expr=seg==="0"?S.expr.slice(0,-1)+k:S.expr+k;
+  if(S.expr.length>20)S.expr=S.expr.slice(0,20);
+  renderExpr();
+}
+function setDate(d){$("date").value=d;$("dTxt").textContent=d===today()?"Today":d}
+function renderTiles(){
+  $("tiles").innerHTML=S.cats[S.fType].map(c=>`<button type="button" class="tile${S.sel===c?" on":""}" data-c="${esc(c)}">${esc(c)}</button>`).join("")+`<button type="button" class="tile${S.sel==="__new"?" on":""}" data-c="__new">+ New</button>`;
+  $("newBox").hidden=S.sel!=="__new";$("catLbl").textContent=S.sel==="__new"?"New category":S.sel;
+}
+function setType(t){
+  S.fType=t;if(S.sel!=="__new"&&!S.cats[t].includes(S.sel))S.sel=S.cats[t][0];
+  $("tExp").setAttribute("aria-pressed",t==="expense");$("tInc").setAttribute("aria-pressed",t==="income");renderTiles();
+}
+function endEdit(){S.edit=null;S.expr="";S.rep=false;$("note").value="";$("newcat").value="";$("repBtn").setAttribute("aria-pressed","false");$("cancel").hidden=true;setDate(today());renderExpr();renderTiles()}
+function submit(){
+  const v=calc(S.expr);if(!(v>0))return err("Enter an amount greater than 0.");
+  let c=S.sel;
+  if(c==="__new"){c=$("newcat").value.trim();if(!c)return err("Name your new category.");if(!S.cats[S.fType].includes(c))S.cats[S.fType].push(c);S.sel=c}
+  err("");
+  const d=$("date").value||today(),rec={category:c,amount:S.fType==="expense"?-v:v,date:d,note:$("note").value.trim()},rep=S.rep,was=S.edit;
+  if(was){const it=S.items.find(x=>x.id===was);if(it.recId&&!rep&&!S.stopped.includes(it.recId))S.stopped.push(it.recId);Object.assign(it,rec);if(rep)it.recId=it.recId||it.id;else delete it.recId}
+  else{const id=newId();S.items.push({id,...rec,...(rep?{recId:id}:{})})}
+  autoRepeat();S.year=+d.slice(0,4);S.month=+d.slice(5,7)-1;
+  endEdit();save();render();toast(was?"Changes saved.":(rec.amount<0?"Expense added.":"Income added."));
+}
+function startEdit(id){
+  const i=S.items.find(x=>x.id===id);if(!i)return;
+  S.edit=id;S.sel=i.category;S.expr=String(Math.abs(i.amount));S.rep=!!i.recId;
+  setType(i.amount<0?"expense":"income");$("note").value=i.note;setDate(i.date);
+  $("repBtn").setAttribute("aria-pressed",S.rep);$("cancel").hidden=false;renderExpr();
+  $("tiles").scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+/* ---------- renderers ---------- */
+function renderPeriod(){
+  $("mon").innerHTML=`<option value="">All months</option>`+MON.map((m,i)=>`<option value="${i}"${S.month===i?" selected":""}>${m}</option>`).join("");
+  const ys=new Set(S.items.map(i=>+i.date.slice(0,4)));ys.add(new Date().getFullYear());ys.add(S.year);
+  $("year").innerHTML=[...ys].sort((a,b)=>b-a).map(y=>`<option${y===S.year?" selected":""}>${y}</option>`).join("");
+}
+function renderLedger(){
+  const p=inPeriod(),inc=sum(p.filter(i=>i.amount>0)),exp=sum(p.filter(i=>i.amount<0)),net=inc+exp;
+  $("balLbl").textContent="Balance for "+label();$("bal").textContent=money(net);$("bal").className=net<0?"neg":"";
+  $("allT").textContent="All-time net worth: "+money(sum(S.items));
+  $("stats").innerHTML=`<div><small>Income</small><b class="inc">${money(inc)}</b></div><div><small>Expenses</small><b class="exp">${money(exp)}</b></div><div><small>Net</small><b class="${net<0?"exp":"inc"}">${money(net)}</b></div>`;
+  if(S.budget>0&&S.month!==null){const sp=-exp,pc=Math.min(100,sp/S.budget*100),left=S.budget-sp;
+    $("budget").innerHTML=`<div class="card" style="padding:12px"><div class="head" style="margin:0"><small>Monthly budget</small><small>${left>=0?money(left)+" left":"Over by "+money(-left)}</small></div><div class="bar"><i style="width:${pc}%;background:${left<0?"var(--exp)":"var(--inc)"}"></i></div><small>${money(sp)} of ${money(S.budget)} spent</small></div>`}else $("budget").innerHTML="";
+  renderDay();
+  const q=S.q.toLowerCase(),l=p.filter(i=>!q||(i.category+" "+i.note).toLowerCase().includes(q)).sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);
+  $("histTitle").textContent="History, "+label();
+  $("list").innerHTML=l.length?l.map(i=>`<li><div class="t"><span>${esc(i.category)}</span><small>${esc(i.date)}${i.note?" · "+esc(i.note):""}${i.recId?" · repeats monthly":""}</small></div><div class="a ${i.amount<0?"exp":"inc"}">${sm(i.amount)}</div><button type="button" data-edit="${i.id}">Edit</button><button type="button" class="x" data-del="${i.id}" aria-label="Delete record">×</button></li>`).join(""):`<li class="empty">No records yet for this period. Use the keypad above to add one.</li>`;
+}
+function renderDay(){
+  const a=$("d1").value,b=$("d2").value||a;
+  if(!a){$("dayOut").innerHTML=`<p class="empty">Pick a date to see your income and expenses for it.</p>`;return}
+  const lo=a<b?a:b,hi=a<b?b:a,p=S.items.filter(i=>i.date>=lo&&i.date<=hi).sort((x,y)=>y.date.localeCompare(x.date)),inc=sum(p.filter(i=>i.amount>0)),exp=sum(p.filter(i=>i.amount<0)),net=inc+exp;
+  $("dayOut").innerHTML=`<div class="stats"><div><small>Income</small><b class="inc">${money(inc)}</b></div><div><small>Expenses</small><b class="exp">${money(exp)}</b></div><div><small>Net</small><b class="${net<0?"exp":"inc"}">${money(net)}</b></div></div>`+(p.length?`<ul>${p.map(i=>`<li><div class="t"><span>${esc(i.category)}</span><small>${esc(i.date)}${i.note?" · "+esc(i.note):""}</small></div><div class="a ${i.amount<0?"exp":"inc"}">${sm(i.amount)}</div></li>`).join("")}</ul>`:`<p class="empty">No records in this range.</p>`);
+}
+function renderWallet(){
+  const inc=sum(S.items.filter(i=>i.amount>0)),exp=sum(S.items.filter(i=>i.amount<0)),nw=inc+exp,n=new Date(),ym=n.getFullYear()+"-"+String(n.getMonth()+1).padStart(2,"0"),mi=S.items.filter(i=>i.date.slice(0,7)===ym),mI=sum(mi.filter(i=>i.amount>0)),mE=sum(mi.filter(i=>i.amount<0));
+  $("nw").textContent=money(nw);
+  $("wcards").innerHTML=`<div><small>Total income</small><b class="inc">${money(inc)}</b></div><div><small>Total expenses</small><b class="exp">${money(exp)}</b></div><div><small>This month</small><b class="${mI+mE<0?"exp":"inc"}">${money(mI+mE)}</b></div><div><small>Saved this month</small><b>${mI>0?Math.round((mI+mE)/mI*100)+"%":"–"}</b></div>`;
+}
+function renderDonut(){
+  const ex=S.bType==="expense",t={};
+  inPeriod().filter(i=>ex?i.amount<0:i.amount>0).forEach(i=>t[i.category]=(t[i.category]||0)+Math.abs(i.amount));
+  const e=Object.entries(t).sort((a,b)=>b[1]-a[1]),tot=e.reduce((s,x)=>s+x[1],0),C=2*Math.PI*80;let acc=0,sv="";
+  e.forEach(([c,v],n)=>{const L=Math.max(v/tot*C-1.5,.5);sv+=`<circle cx="110" cy="110" r="80" fill="none" stroke="${COL[n%COL.length]}" stroke-width="30" stroke-dasharray="${L} ${C-L}" stroke-dashoffset="${-acc}" transform="rotate(-90 110 110)"/>`;acc+=v/tot*C});
+  $("donut").innerHTML=`<svg viewBox="0 0 220 220" role="img" aria-label="${ex?"Expenses":"Income"} by category, ${label()}">${e.length?sv:`<circle cx="110" cy="110" r="80" fill="none" stroke="var(--line)" stroke-width="30"/>`}<text x="110" y="104" text-anchor="middle" class="tx">Total ${ex?"expenses":"income"}</text><text x="110" y="126" text-anchor="middle" class="big" style="fill:var(${ex?"--exp":"--inc"})">${money(tot)}</text></svg>`;
+  $("bExp").setAttribute("aria-pressed",ex);$("bInc").setAttribute("aria-pressed",!ex);
+  $("brk").innerHTML=e.length?e.map(([c,v],n)=>`<li><i class="dot" style="background:${COL[n%COL.length]}"></i><div class="t"><span>${esc(c)}</span></div><div class="a">${money(v)}<small>${Math.round(v/tot*100)}%</small></div></li>`).join(""):`<li class="empty">Nothing recorded for ${label()} yet.</li>`;
+}
+function renderChart(){
+  const inc=Array(12).fill(0),exp=Array(12).fill(0);
+  inYear().forEach(i=>{const m=+i.date.slice(5,7)-1;if(i.amount>0)inc[m]+=i.amount;else exp[m]-=i.amount});
+  const mx=Math.max(1,...inc,...exp),W=560,H=230,L=44,T=10,B=28,pw=W-L-8,ph=H-T-B,sl=pw/12,bw=sl*.32;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Income and expenses by month for ${S.year}">`;
+  [0,.5,1].forEach(f=>{const y=T+ph-ph*f;s+=`<line x1="${L}" x2="${W-8}" y1="${y}" y2="${y}" class="gl"/><text x="${L-6}" y="${y+4}" text-anchor="end" class="tx">${ab(mx*f)}</text>`});
+  for(let m=0;m<12;m++){
+    const x0=L+m*sl,hi=ph*inc[m]/mx,he=ph*exp[m]/mx;
+    if(S.month===m)s+=`<rect x="${x0}" y="${T}" width="${sl}" height="${ph}" class="sel"/>`;
+    s+=`<rect x="${x0+sl*.14}" y="${T+ph-hi}" width="${bw}" height="${hi}" rx="2" class="bi"><title>${MON[m]} income ${money(inc[m])}</title></rect><rect x="${x0+sl*.14+bw+2}" y="${T+ph-he}" width="${bw}" height="${he}" rx="2" class="be"><title>${MON[m]} expenses ${money(-exp[m])}</title></rect><text x="${x0+sl/2}" y="${H-9}" text-anchor="middle" class="tx">${MON[m]}</text><rect x="${x0}" y="${T}" width="${sl}" height="${ph+B}" fill="transparent" data-m="${m}" class="hit"/>`;
+  }
+  $("chart").innerHTML=s+"</svg>";$("chTitle").textContent="Income and expenses by month, "+S.year;
+}
+function renderCmp(){
+  const m=S.month!==null,cur=S.year*12+(S.month||0),avg=m&&S.cmp==="avg";
+  const tot=f=>{const t={};S.items.filter(f).forEach(i=>{const k=(i.amount<0?"e|":"i|")+i.category;t[k]=(t[k]||0)+Math.abs(i.amount)});return t};
+  let a,b,lbl,dv=1;
+  if(m){a=tot(i=>ix(i)===cur);if(avg){b=tot(i=>ix(i)>=cur-3&&ix(i)<cur);dv=3;lbl="your 3-month average"}else{b=tot(i=>ix(i)===cur-1);lbl="last month"}}
+  else{a=tot(i=>+i.date.slice(0,4)===S.year);b=tot(i=>+i.date.slice(0,4)===S.year-1);lbl="last year"}
+  $("cmpSeg").hidden=!m;$("cPrev").setAttribute("aria-pressed",!avg);$("cAvg").setAttribute("aria-pressed",avg);
+  const keys=[...new Set([...Object.keys(a),...Object.keys(b)])];
+  const rows=keys.map(k=>{const c=a[k]||0,p=(b[k]||0)/dv,d=c-p;return{k,c,p,d,ex:k[0]==="e",pct:p?Math.round(Math.abs(d)/p*100):null}}).filter(r=>Math.abs(r.d)>=.005).sort((x,y)=>Math.abs(y.d)-Math.abs(x.d));
+  const side=ex=>[rows.filter(r=>r.ex===ex).reduce((s,r)=>s+r.c,0),rows.filter(r=>r.ex===ex).reduce((s,r)=>s+r.p,0)];
+  const line=ex=>{const [c,p]=side(ex),d=c-p;if(!c&&!p)return"";if(Math.abs(d)<.005)return`<p class="sum">${ex?"Spending":"Income"} is the same as ${lbl}.</p>`;
+    const good=ex?d<0:d>0;return`<p class="sum ${good?"inc":"exp"}">${ex?"You spent":"You earned"} ${money(Math.abs(d))} ${d>0?"more":"less"} than ${lbl}${p?` (${d>0?"+":"−"}${Math.round(Math.abs(d)/p*100)}%)`:""}.</p>`};
+  $("cmpTop").innerHTML=rows.length?line(true)+line(false):"";
+  $("cmp").innerHTML=rows.length?rows.map(r=>{const nm=r.k.slice(2),good=r.ex?r.d<0:r.d>0;
+    return`<li><div class="t"><span>${esc(nm)}</span><small>${r.ex?"Expense":"Income"}: ${money(r.c)} vs ${money(r.p)}</small></div><div class="a ${good?"inc":"exp"}">${r.d>0?"▲":"▼"} ${money(Math.abs(r.d))}<small>${r.pct===null?"new":r.pct+"%"}</small></div></li>`}).join(""):`<li class="empty">Nothing to compare yet. Add records in two different periods and the changes appear here.</li>`;
+}
+function render(){
+  renderPeriod();renderLedger();renderWallet();renderDonut();renderChart();renderCmp();
+  document.querySelectorAll(".eye").forEach(b=>b.textContent=S.hide?"Show":"Hide");
+}
+function tab(t){S.tab=t;["ledger","wallet","charts","more"].forEach(x=>$("tab-"+x).hidden=x!==t);
+  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-current",b.dataset.tab===t));
+  $("period").hidden=!(t==="ledger"||t==="charts");window.scrollTo(0,0)}
+function step(d){if(S.month===null)S.year+=d;else{let m=S.month+d;if(m<0){m=11;S.year--}else if(m>11){m=0;S.year++}S.month=m}render()}
+
+/* ---------- events ---------- */
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>tab(b.dataset.tab));
+document.querySelectorAll(".eye").forEach(b=>b.onclick=()=>{S.hide=!S.hide;save();render()});
+$("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);
+$("year").onchange=e=>{S.year=+e.target.value;render()};
+$("mon").onchange=e=>{S.month=e.target.value===""?null:+e.target.value;render()};
+$("tExp").onclick=()=>setType("expense");$("tInc").onclick=()=>setType("income");
+$("tiles").onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;S.sel=b.dataset.c;renderTiles()};
+$("keys").onclick=e=>{const b=e.target.closest("[data-k]");if(b)press(b.dataset.k)};
+let ht;$("bsp").onpointerdown=()=>{ht=setTimeout(()=>{S.expr="";renderExpr()},500)};
+["pointerup","pointerleave","pointercancel"].forEach(ev=>$("bsp").addEventListener(ev,()=>clearTimeout(ht)));
+$("date").onchange=e=>setDate(e.target.value||today());
+$("repBtn").onclick=()=>{S.rep=!S.rep;$("repBtn").setAttribute("aria-pressed",S.rep)};
+$("ok").onclick=submit;$("cancel").onclick=()=>{endEdit();err("")};
+document.addEventListener("keydown",e=>{
+  if(S.tab!=="ledger"||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||e.metaKey||e.ctrlKey)return;
+  if(/^[0-9.+\-*/]$/.test(e.key))press(e.key);else if(e.key==="Backspace")press("⌫");else if(e.key==="Enter")submit();
+});
+$("bExp").onclick=()=>{S.bType="expense";renderDonut()};$("bInc").onclick=()=>{S.bType="income";renderDonut()};
+$("cPrev").onclick=()=>{S.cmp="prev";renderCmp()};$("cAvg").onclick=()=>{S.cmp="avg";renderCmp()};
+$("chart").onclick=e=>{const h=e.target.closest("[data-m]");if(!h)return;const m=+h.dataset.m;S.month=S.month===m?null:m;render()};
+$("d1").oninput=$("d2").oninput=renderDay;
+$("q").oninput=e=>{S.q=e.target.value;renderLedger()};
+$("list").onclick=e=>{
+  const ed=e.target.closest("[data-edit]"),dl=e.target.closest("[data-del]");
+  if(ed)startEdit(+ed.dataset.edit);
+  if(dl){const it=S.items.find(x=>x.id===+dl.dataset.del);if(!it)return;S.items=S.items.filter(x=>x!==it);
+    const stop=it.recId&&!S.stopped.includes(it.recId);if(stop)S.stopped.push(it.recId);save();render();
+    toast(stop?"Deleted. It will no longer repeat.":"Record deleted.",()=>{S.items.push(it);if(stop)S.stopped=S.stopped.filter(r=>r!==it.recId);save();render()})}
+};
+$("cur").oninput=e=>{S.cur=e.target.value.trim()||"RM";save();render()};
+$("bud").oninput=e=>{S.budget=Math.max(0,+e.target.value||0);save();renderLedger()};
+$("exp2").onclick=()=>{$("bk").value=JSON.stringify({items:S.items,cats:S.cats,cur:S.cur,stopped:S.stopped,emo:S.emo,budget:S.budget});$("bk").select();$("bkMsg").textContent="Copy this text and keep it somewhere safe."};
+$("imp").onclick=()=>{try{const d=JSON.parse($("bk").value);if(!d||!Array.isArray(d.items))throw 0;apply(d);autoRepeat();save();render();setType(S.fType);$("bkMsg").textContent="Restored "+S.items.length+" records."}catch(e){$("bkMsg").textContent="That text is not a valid backup. Paste the full text from Show my data."}};
+
+load();autoRepeat();
+$("logo").src=document.querySelector('link[rel="apple-touch-icon"]').href;
+$("cur").value=S.cur;$("bud").value=S.budget||"";setDate(today());$("d1").value=today();
+S.sel=S.cats.expense[0];setType("expense");renderExpr();render();
+</script>
+</body>
+</html>
